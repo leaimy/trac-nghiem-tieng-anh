@@ -1,3 +1,4 @@
 .idea/
-.vscode/
 ninja-config.json
+config.bat
+node_modules
